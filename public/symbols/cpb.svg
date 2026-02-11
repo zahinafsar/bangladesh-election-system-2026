@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="359.18494"
+   height="374.55112"
+   viewBox="0 0 331 331"
+   version="1.0"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.45.1"
+   sodipodi:docname="Hoz.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape"
+   sodipodi:docbase="C:\Documents and Settings\HP_Administrator\Desktop">
+  <metadata
+     id="metadata19">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:window-height="710"
+     inkscape:window-width="1024"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     inkscape:zoom="1.2886006"
+     inkscape:cx="207.38163"
+     inkscape:cy="195.0467"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4"
+     inkscape:current-layer="svg2" />
+  <defs
+     id="defs4">
+    <clipPath
+       id="clip0">
+      <rect
+         width="331"
+         height="331"
+         id="rect7"
+         x="0"
+         y="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3260">
+      <rect
+         id="rect3246"
+         height="331"
+         width="331"
+         x="0"
+         y="0" />
+    </clipPath>
+  </defs>
+  <path
+     id="path14"
+     d="M 172.68092,-5.6700811 C 207.18274,6.6615967 239.11717,26.107567 266.05323,50.99627 C 291.88969,75.154689 313.81165,104.75035 324.2449,138.94557 C 349.7804,242.23767 277.49664,310.78446 206.58093,311.56202 C 178.68662,312.79911 150.8024,303.77749 128.04267,287.75261 C 115.7697,279.2895 104.70745,269.17009 94.559286,258.2636 C 92.821162,259.97908 90.924195,261.51843 88.973623,262.98459 C 89.457315,266.64444 89.981399,270.29958 90.484347,273.96031 C 86.675726,274.18015 82.873359,275.11457 79.673194,277.26784 C 69.799378,283.54629 62.942703,293.29275 55.934441,302.44256 C 47.244076,313.76245 39.433234,326.32729 27.322218,334.34539 C 19.982761,338.89464 9.1224335,336.97182 4.6276457,329.32525 C -0.073420973,321.82308 2.6384254,312.14008 7.7018709,305.55895 C 20.077208,287.30932 42.172768,279.50957 56.006328,262.69601 C 59.604304,258.1788 62.32513,252.94309 63.674902,247.30677 C 67.208219,247.53334 70.7419,247.76377 74.276425,247.99472 C 77.270151,244.9481 80.27846,241.91695 83.26076,238.86047 C 86.585861,238.77425 89.974553,239.13086 93.257472,238.4877 C 96.684308,235.45507 99.416261,231.72648 102.51107,228.36745 C 105.90092,229.32033 107.82724,232.51067 110.28038,234.78897 C 125.44299,248.64469 142.78215,260.71964 162.54464,266.8773 C 230.23942,280.81707 280.62283,248.30151 289.13109,183.97539 C 290.81849,159.06627 285.07386,134.28673 276.89053,110.92078 C 265.32283,80.08392 243.2069,54.696817 219.16965,32.858527 C 204.14613,19.460149 188.66265,6.5619969 172.68092,-5.6700811 z "
+     style="fill:#000000;stroke:#ffd700;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10"
+     sodipodi:nodetypes="ccccccccccccccccccccccccc" />
+</svg>

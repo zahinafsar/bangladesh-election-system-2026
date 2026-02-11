@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Vote {
+  id             String   @id @default(cuid())
+  partyId        String
+  faceDescriptor Float[]
+  ipAddress      String?
+  createdAt      DateTime @default(now())
+
+  @@index([partyId])
+  @@index([createdAt])
+}
+
+model RateLimit {
+  id        String   @id
+  count     Int      @default(1)
+  updatedAt DateTime @default(now()) @updatedAt
+
+  @@index([updatedAt])
+}
